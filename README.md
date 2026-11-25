@@ -49,7 +49,8 @@ B.Tech – Computer Science & Information Technology (CSIT)
 - Involved in technical activities and collaborative initiatives.
 - Supporting technology-driven projects and community activities.
 
----
+### Google developer club(GDG)
+** AIML member **
 
 ## 🛠️ Technical Skills
 

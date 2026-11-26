@@ -13,20 +13,6 @@ CSIT Student | Developer | AI & ML Enthusiast | Open Source Contributor
 </p>
 
 ---
-
-## 👩‍💻 About Me
-
-  Computer Science & Information Technology student at **REVA University, Bengaluru**.
-
--  Pursuing B.Tech in Computer Science & Information Technology.
--  Interested in software development and problem-solving.
--  Passionate about Artificial Intelligence, Machine Learning, Deep Learning and NLP.
--  Exploring open-source development and collaborating with developer communities.
--  Working towards becoming a Data Scientist.
--  I enjoy building real-world projects and continuously learning new technologies.
-
----
-
 ## 🎓 Education
 
 **REVA University, Bengaluru**
